@@ -100,9 +100,9 @@ const STUDENTS = [
 ];
 
 const EXAMS = [
-  { id: 'unit1', name: 'Unit Test 1', max: 25 },
-  { id: 'half', name: 'Half Yearly', max: 50 },
-  { id: 'final', name: 'Final Exam', max: 100 },
+  { id: 'minor1', name: 'Minor 1', max: 20 },
+  { id: 'minor2', name: 'Minor 2', max: 50 },
+  { id: 'mainexam', name: 'main exam', max: 100 },
 ];
 
 function makeSeed() {
